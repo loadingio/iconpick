@@ -1,0 +1,35 @@
+{
+  "author": "zbryikt",
+  "name": "ldiconpicker",
+  "license": "MIT",
+  "description": "Icon Picker Widget for open source icon sets",
+  "version": "0.0.1",
+  "style": "dist/index.min.css",
+  "browser": "dist/index.min.js",
+  "main": "dist/index.min.js",
+  "files": [
+    "dist/**/*"
+  ],
+  "homepage": "https://github.com/loadingio/iconpick",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/loadingio/iconpick"
+  },
+  "scripts": {
+    "build": "./build",
+    "data": "node tool/build-data.js",
+    "start": "npx server -r web -o true"
+  },
+  "devDependencies": {
+    "@zbryikt/template": "^2.5.0",
+    "fedep": "^1.9.0",
+    "livescript": "^1.6.0",
+    "stylus": "^0.64.0",
+    "uglify-js": "^3.19.3",
+    "uglifycss": "^0.0.29"
+  },
+  "frontendDependencies": {
+    "root": "web/static/assets/lib",
+    "modules": []
+  }
+}

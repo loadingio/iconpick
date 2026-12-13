@@ -1,0 +1,629 @@
+{
+ "source": "osicon",
+ "updated": "2026-11-02",
+ "sets": [
+  {
+   "id": "tabler",
+   "name": "Tabler Icons",
+   "author": "Paweł Kuna",
+   "style": "outline",
+   "version": "3.50.0",
+   "license": {
+    "id": "MIT",
+    "name": "MIT License",
+    "url": "https://opensource.org/license/mit"
+   },
+   "repo": "https://github.com/tabler/tabler-icons",
+   "homepage": "https://tabler.io/icons",
+   "count": 4825,
+   "cats": {
+    "development": 127,
+    "text": 408,
+    "math": 292,
+    "devices": 426,
+    "health": 87,
+    "nature": 111,
+    "sports": 124,
+    "design": 353,
+    "interface": 784,
+    "communication": 121,
+    "transport": 90,
+    "maps": 266,
+    "media": 161,
+    "shapes": 258,
+    "photo": 52,
+    "food": 96,
+    "files": 224,
+    "buildings": 135,
+    "arrows": 334,
+    "commerce": 231,
+    "animals": 19,
+    "charts": 39,
+    "people": 87
+   }
+  },
+  {
+   "id": "lucide",
+   "name": "Lucide",
+   "author": "Lucide Contributors",
+   "style": "outline",
+   "version": "1.64.0",
+   "license": {
+    "id": "ISC",
+    "name": "ISC License",
+    "url": "https://opensource.org/license/isc-license-txt"
+   },
+   "repo": "https://github.com/lucide-icons/lucide",
+   "homepage": "https://lucide.dev",
+   "count": 1979,
+   "cats": {
+    "text": 282,
+    "people": 133,
+    "health": 35,
+    "media": 61,
+    "buildings": 62,
+    "devices": 114,
+    "layout": 91,
+    "food": 76,
+    "transport": 50,
+    "math": 29,
+    "objects": 20,
+    "photo": 30,
+    "files": 112,
+    "commerce": 45,
+    "arrows": 151,
+    "shapes": 44,
+    "science": 26,
+    "design": 70,
+    "sports": 55,
+    "communication": 105,
+    "maps": 56,
+    "alerts": 17,
+    "animals": 16,
+    "nature": 58,
+    "development": 85,
+    "connectivity": 33,
+    "security": 21,
+    "time": 55,
+    "charts": 33,
+    "interface": 14
+   }
+  },
+  {
+   "id": "phosphor",
+   "name": "Phosphor Icons",
+   "author": "Phosphor Icons",
+   "style": "regular",
+   "version": "2.1.1",
+   "license": {
+    "id": "MIT",
+    "name": "MIT License",
+    "url": "https://opensource.org/license/mit"
+   },
+   "repo": "https://github.com/phosphor-icons/core",
+   "homepage": "https://phosphoricons.com",
+   "count": 1432,
+   "cats": {
+    "commerce": 218,
+    "communication": 106,
+    "maps": 102,
+    "media": 94,
+    "interface": 172,
+    "sports": 58,
+    "design": 161,
+    "health": 36,
+    "charts": 107,
+    "objects": 63,
+    "arrows": 125,
+    "development": 57,
+    "people": 49,
+    "nature": 58,
+    "text": 26
+   }
+  },
+  {
+   "id": "bootstrap",
+   "name": "Bootstrap Icons",
+   "author": "The Bootstrap Authors",
+   "style": "mixed",
+   "version": "1.13.2",
+   "license": {
+    "id": "MIT",
+    "name": "MIT License",
+    "url": "https://opensource.org/license/mit"
+   },
+   "repo": "https://github.com/twbs/icons",
+   "homepage": "https://icons.getbootstrap.com",
+   "count": 1993,
+   "cats": {
+    "shapes": 129,
+    "text": 58,
+    "charts": 12,
+    "transport": 65,
+    "devices": 149,
+    "design": 72,
+    "interface": 120,
+    "files": 234,
+    "arrows": 125,
+    "media": 96,
+    "communication": 143,
+    "objects": 259,
+    "maps": 44,
+    "commerce": 57,
+    "buildings": 24,
+    "time": 63,
+    "health": 14,
+    "alerts": 66,
+    "nature": 82,
+    "layout": 26,
+    "sports": 25,
+    "people": 105,
+    "security": 25
+   }
+  },
+  {
+   "id": "material",
+   "name": "Material Symbols",
+   "author": "Google",
+   "style": "outlined",
+   "version": "0.48.2",
+   "license": {
+    "id": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0"
+   },
+   "repo": "https://github.com/google/material-design-icons",
+   "homepage": "https://fonts.google.com/icons",
+   "count": 3928,
+   "cats": {
+    "media": 198,
+    "photo": 252,
+    "interface": 732,
+    "people": 225,
+    "devices": 469,
+    "other": 314,
+    "health": 40,
+    "maps": 269,
+    "communication": 133,
+    "buildings": 185,
+    "commerce": 43,
+    "alerts": 75,
+    "development": 38,
+    "design": 98,
+    "text": 326,
+    "arrows": 138,
+    "layout": 19,
+    "sports": 49,
+    "food": 17,
+    "files": 99,
+    "math": 29,
+    "shapes": 20,
+    "charts": 15,
+    "transport": 39,
+    "objects": 20,
+    "time": 18,
+    "nature": 53,
+    "security": 3,
+    "science": 3,
+    "animals": 2,
+    "connectivity": 7
+   }
+  },
+  {
+   "id": "carbon",
+   "name": "Carbon Icons",
+   "author": "IBM",
+   "style": "mixed",
+   "version": "11.91.0",
+   "license": {
+    "id": "Apache-2.0",
+    "name": "Apache License 2.0",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0"
+   },
+   "repo": "https://github.com/carbon-design-system/carbon",
+   "homepage": "https://carbondesignsystem.com/elements/icons/library/",
+   "count": 2514,
+   "cats": {
+    "health": 122,
+    "files": 224,
+    "development": 354,
+    "people": 95,
+    "commerce": 84,
+    "nature": 134,
+    "charts": 311,
+    "arrows": 61,
+    "interface": 395,
+    "maps": 178,
+    "devices": 166,
+    "time": 23,
+    "text": 237,
+    "alerts": 78,
+    "science": 29,
+    "objects": 23
+   }
+  },
+  {
+   "id": "heroicons",
+   "name": "Heroicons",
+   "author": "Tailwind Labs",
+   "style": "outline",
+   "version": "2.2.0",
+   "license": {
+    "id": "MIT",
+    "name": "MIT License",
+    "url": "https://opensource.org/license/mit"
+   },
+   "repo": "https://github.com/tailwindlabs/heroicons",
+   "homepage": "https://heroicons.com",
+   "count": 322,
+   "cats": {
+    "maps": 10,
+    "interface": 35,
+    "files": 35,
+    "arrows": 67,
+    "communication": 17,
+    "text": 20,
+    "media": 18,
+    "other": 5,
+    "devices": 18,
+    "science": 1,
+    "design": 14,
+    "development": 6,
+    "buildings": 5,
+    "commerce": 18,
+    "time": 3,
+    "charts": 4,
+    "shapes": 8,
+    "nature": 4,
+    "people": 13,
+    "math": 8,
+    "layout": 4,
+    "alerts": 2,
+    "photo": 1,
+    "objects": 2,
+    "sports": 2,
+    "connectivity": 1,
+    "transport": 1
+   }
+  },
+  {
+   "id": "feather",
+   "name": "Feather",
+   "author": "Cole Bemis",
+   "style": "outline",
+   "version": "4.29.2",
+   "license": {
+    "id": "MIT",
+    "name": "MIT License",
+    "url": "https://opensource.org/license/mit"
+   },
+   "repo": "https://github.com/feathericons/feather",
+   "homepage": "https://feathericons.com",
+   "count": 269,
+   "cats": {
+    "health": 1,
+    "media": 24,
+    "interface": 36,
+    "text": 18,
+    "maps": 12,
+    "photo": 5,
+    "files": 16,
+    "arrows": 39,
+    "shapes": 7,
+    "charts": 3,
+    "devices": 21,
+    "objects": 2,
+    "design": 11,
+    "time": 1,
+    "nature": 14,
+    "food": 1,
+    "commerce": 9,
+    "development": 9,
+    "math": 7,
+    "people": 9,
+    "layout": 3,
+    "buildings": 1,
+    "communication": 11,
+    "alerts": 4,
+    "connectivity": 2,
+    "other": 1,
+    "transport": 1,
+    "security": 1
+   }
+  },
+  {
+   "id": "iconoir",
+   "name": "Iconoir",
+   "author": "Luca Burgio",
+   "style": "regular",
+   "version": "7.12.1",
+   "license": {
+    "id": "MIT",
+    "name": "MIT License",
+    "url": "https://opensource.org/license/mit"
+   },
+   "repo": "https://github.com/iconoir-icons/iconoir",
+   "homepage": "https://iconoir.com",
+   "count": 1333,
+   "cats": {
+    "people": 53,
+    "health": 18,
+    "files": 50,
+    "other": 131,
+    "charts": 11,
+    "devices": 91,
+    "maps": 48,
+    "media": 78,
+    "interface": 150,
+    "design": 68,
+    "text": 86,
+    "food": 27,
+    "arrows": 100,
+    "sports": 42,
+    "communication": 50,
+    "nature": 35,
+    "commerce": 72,
+    "buildings": 33,
+    "development": 36,
+    "objects": 19,
+    "photo": 15,
+    "transport": 22,
+    "shapes": 38,
+    "connectivity": 1,
+    "time": 12,
+    "math": 27,
+    "alerts": 12,
+    "animals": 1,
+    "layout": 3,
+    "science": 4
+   }
+  },
+  {
+   "id": "ionicons",
+   "name": "Ionicons",
+   "author": "Ionic",
+   "style": "outline",
+   "version": "8.1.0",
+   "license": {
+    "id": "MIT",
+    "name": "MIT License",
+    "url": "https://opensource.org/license/mit"
+   },
+   "repo": "https://github.com/ionic-team/ionicons",
+   "homepage": "https://ionic.io/ionicons",
+   "count": 419,
+   "cats": {
+    "people": 23,
+    "text": 20,
+    "maps": 21,
+    "interface": 63,
+    "media": 34,
+    "sports": 13,
+    "photo": 7,
+    "arrows": 49,
+    "files": 21,
+    "communication": 16,
+    "commerce": 17,
+    "nature": 16,
+    "health": 7,
+    "charts": 5,
+    "devices": 21,
+    "science": 1,
+    "food": 8,
+    "objects": 3,
+    "other": 11,
+    "design": 15,
+    "development": 10,
+    "transport": 3,
+    "time": 5,
+    "alerts": 9,
+    "shapes": 10,
+    "layout": 6,
+    "animals": 2,
+    "buildings": 2,
+    "security": 1
+   }
+  },
+  {
+   "id": "octicons",
+   "name": "Octicons",
+   "author": "GitHub",
+   "style": "mixed",
+   "version": "19.42.0",
+   "license": {
+    "id": "MIT",
+    "name": "MIT License",
+    "url": "https://opensource.org/license/mit"
+   },
+   "repo": "https://github.com/primer/octicons",
+   "homepage": "https://primer.style/octicons",
+   "count": 351,
+   "cats": {
+    "people": 9,
+    "development": 35,
+    "interface": 62,
+    "other": 15,
+    "arrows": 24,
+    "files": 44,
+    "science": 1,
+    "communication": 25,
+    "text": 33,
+    "charts": 4,
+    "design": 14,
+    "devices": 11,
+    "time": 2,
+    "alerts": 6,
+    "shapes": 13,
+    "nature": 6,
+    "commerce": 6,
+    "health": 2,
+    "sports": 3,
+    "layout": 1,
+    "maps": 10,
+    "photo": 3,
+    "buildings": 3,
+    "math": 3,
+    "objects": 4,
+    "media": 10,
+    "security": 2
+   }
+  }
+ ],
+ "cats": [
+  {
+   "id": "arrows",
+   "name": "Arrows & Directions",
+   "zh": "箭頭與方向"
+  },
+  {
+   "id": "interface",
+   "name": "Interface & Controls",
+   "zh": "介面與控制"
+  },
+  {
+   "id": "layout",
+   "name": "Layout & Windows",
+   "zh": "版面與視窗"
+  },
+  {
+   "id": "alerts",
+   "name": "Alerts & Status",
+   "zh": "提示與狀態"
+  },
+  {
+   "id": "communication",
+   "name": "Communication & Social",
+   "zh": "通訊與社群"
+  },
+  {
+   "id": "media",
+   "name": "Audio & Video",
+   "zh": "影音"
+  },
+  {
+   "id": "photo",
+   "name": "Photography & Images",
+   "zh": "攝影與圖片"
+  },
+  {
+   "id": "files",
+   "name": "Files & Folders",
+   "zh": "檔案與資料夾"
+  },
+  {
+   "id": "text",
+   "name": "Text & Editing",
+   "zh": "文字與編輯"
+  },
+  {
+   "id": "design",
+   "name": "Design & Drawing",
+   "zh": "設計與繪圖"
+  },
+  {
+   "id": "shapes",
+   "name": "Shapes & Symbols",
+   "zh": "形狀與符號"
+  },
+  {
+   "id": "development",
+   "name": "Development & Data",
+   "zh": "開發與資料"
+  },
+  {
+   "id": "charts",
+   "name": "Charts & Business",
+   "zh": "圖表與商業"
+  },
+  {
+   "id": "devices",
+   "name": "Devices & Hardware",
+   "zh": "裝置與硬體"
+  },
+  {
+   "id": "connectivity",
+   "name": "Network & Connectivity",
+   "zh": "網路與連線"
+  },
+  {
+   "id": "commerce",
+   "name": "Shopping & Finance",
+   "zh": "購物與金融"
+  },
+  {
+   "id": "maps",
+   "name": "Maps & Travel",
+   "zh": "地圖與旅遊"
+  },
+  {
+   "id": "transport",
+   "name": "Transportation",
+   "zh": "交通運輸"
+  },
+  {
+   "id": "buildings",
+   "name": "Home & Buildings",
+   "zh": "居家與建築"
+  },
+  {
+   "id": "objects",
+   "name": "Objects & Tools",
+   "zh": "物品與工具"
+  },
+  {
+   "id": "nature",
+   "name": "Weather & Nature",
+   "zh": "天氣與自然"
+  },
+  {
+   "id": "animals",
+   "name": "Animals",
+   "zh": "動物"
+  },
+  {
+   "id": "food",
+   "name": "Food & Drink",
+   "zh": "餐飲"
+  },
+  {
+   "id": "health",
+   "name": "Health & Medical",
+   "zh": "健康與醫療"
+  },
+  {
+   "id": "science",
+   "name": "Science & Education",
+   "zh": "科學與教育"
+  },
+  {
+   "id": "people",
+   "name": "People & Emotions",
+   "zh": "人物與情緒"
+  },
+  {
+   "id": "security",
+   "name": "Security & Privacy",
+   "zh": "安全與隱私"
+  },
+  {
+   "id": "time",
+   "name": "Date & Time",
+   "zh": "日期與時間"
+  },
+  {
+   "id": "sports",
+   "name": "Sports & Games",
+   "zh": "運動與遊戲"
+  },
+  {
+   "id": "math",
+   "name": "Math & Numbers",
+   "zh": "數學與數字"
+  },
+  {
+   "id": "other",
+   "name": "Miscellaneous",
+   "zh": "其他"
+  }
+ ]
+}

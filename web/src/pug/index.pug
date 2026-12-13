@@ -1,0 +1,68 @@
+doctype html
+html(lang="zh-Hant")
+  head
+    meta(charset="utf-8")
+    meta(name="viewport",content="width=device-width, initial-scale=1")
+    title ldiconpicker
+    +css([{name: "ldiconpicker", version: "dev"}])
+    style(type="text/css"): :stylus
+      body
+        margin: 0
+        padding: 24px
+        font: 14px/1.5 system-ui, sans-serif
+        background: #f6f7f9
+        color: #222
+      .row
+        display: flex
+        gap: 24px
+        flex-wrap: wrap
+      .box
+        background: #fff
+        border: 1px solid #e3e3e3
+        border-radius: 10px
+      #inline
+        width: 560px
+        max-width: 100%
+        height: 520px
+        overflow: hidden
+      #out
+        flex: 1 1 300px
+        padding: 16px
+      #preview
+        font-size: 64px
+        color: #2f6fed
+        line-height: 1
+      pre
+        white-space: pre-wrap
+        word-break: break-all
+        font-size: 12px
+        background: #f6f7f9
+        padding: 8px
+        border-radius: 6px
+      button
+        font: inherit
+        padding: 6px 14px
+  body
+    h2 ldiconpicker
+    p: button#open 彈出視窗選取 ( ldiconpicker.get )
+    .row
+      #inline.box
+      #out.box
+        #preview
+        #id
+        pre#credit
+        pre#svg
+    +script([{name: "ldiconpicker", version: "dev"}])
+    script(type="module"): :lsc
+      ldiconpicker.config base: "/assets/lib/ldiconpicker/dev/data/"
+      show = (icon) ->
+        if !icon => return
+        document.querySelector('#preview').innerHTML = icon.svg
+        document.querySelector('#id').textContent = icon.id
+        document.querySelector('#credit').textContent = JSON.stringify(icon.credit, null, 2)
+        document.querySelector('#svg').textContent = icon.svg
+      picker = new ldiconpicker root: '#inline', value: 'lucide:star'
+      picker.on \pick, show
+      picker.on \select, show
+      document.querySelector('#open').addEventListener \click, ->
+        ldiconpicker.get(value: picker.get-value!).then show

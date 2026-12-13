@@ -1,0 +1,6 @@
+node_modules
+.work
+.gen
+.view
+web/.view
+web/static/assets/lib

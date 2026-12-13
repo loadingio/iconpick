@@ -19,7 +19,7 @@
     ldiconpicker.config({base: "@loadingio/iconpick/data/"});
     </script>
 
-`base` 是資料目錄 ( `dist/data/` ) 的網址. 資料需另外放到可存取的位置.
+`base` 是資料目錄的網址: 發布的套件中為 `data/`, repo 中為 `dist/data/`. 資料需放到可存取的位置.
 
 
 ## 圖示 id

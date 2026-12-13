@@ -1,6 +1,6 @@
-# ldiconpicker
+# @loadingio/iconpick
 
-開源圖示集的圖示選擇器. 資料來自 `osicon` ( 11 組、約 1.9 萬個圖示 ), 依圖示集 lazy load.
+開源圖示集的圖示選擇器 ( 全域變數 / 模組匯出為 `ldiconpicker` ). 資料來自 `osicon` ( 11 組、約 1.9 萬個圖示 ), 依圖示集 lazy load.
 
  - 搜尋: 英文名稱 / tags, 與繁體中文關鍵字 ( 約 4500 個英文單字的中文對照 )
  - 圖示集切換、通用分類篩選 ( 31 類 )
@@ -11,10 +11,12 @@
 
 ## 安裝與載入
 
-    <link rel="stylesheet" href="ldiconpicker/index.min.css">
-    <script src="ldiconpicker/index.min.js"></script>
+    npm install @loadingio/iconpick
+
+    <link rel="stylesheet" href="@loadingio/iconpick/index.min.css">
+    <script src="@loadingio/iconpick/index.min.js"></script>
     <script>
-    ldiconpicker.config({base: "ldiconpicker/data/"});
+    ldiconpicker.config({base: "@loadingio/iconpick/data/"});
     </script>
 
 `base` 是資料目錄 ( `dist/data/` ) 的網址. 資料需另外放到可存取的位置.
@@ -129,7 +131,7 @@
     npm install
     npx fedep              # 前端相依套件複製到 web/static/assets/lib/
     npm run data
-    ./build                # dist/index.* 並複製到 web/static/assets/lib/ldiconpicker/dev/
+    ./build                # dist/index.* 並複製到 web/static/assets/lib/@loadingio/iconpick/dev/
     npm start              # demo 站 ( web/src/pug, @zbryikt/template )
 
 

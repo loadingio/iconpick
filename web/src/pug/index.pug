@@ -3,8 +3,8 @@ html(lang="zh-Hant")
   head
     meta(charset="utf-8")
     meta(name="viewport",content="width=device-width, initial-scale=1")
-    title ldiconpicker
-    +css([{name: "ldiconpicker", version: "dev"}])
+    title iconpick
+    +css([{name: "@loadingio/iconpick", version: "dev"}])
     style(type="text/css"): :stylus
       body
         margin: 0
@@ -43,7 +43,7 @@ html(lang="zh-Hant")
         font: inherit
         padding: 6px 14px
   body
-    h2 ldiconpicker
+    h2 @loadingio/iconpick
     p: button#open 彈出視窗選取 ( ldiconpicker.get )
     .row
       #inline.box
@@ -52,9 +52,9 @@ html(lang="zh-Hant")
         #id
         pre#credit
         pre#svg
-    +script([{name: "ldiconpicker", version: "dev"}])
+    +script([{name: "@loadingio/iconpick", version: "dev"}])
     script(type="module"): :lsc
-      ldiconpicker.config base: "/assets/lib/ldiconpicker/dev/data/"
+      ldiconpicker.config base: "/assets/lib/@loadingio/iconpick/dev/data/"
       show = (icon) ->
         if !icon => return
         document.querySelector('#preview').innerHTML = icon.svg

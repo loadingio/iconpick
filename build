@@ -13,8 +13,8 @@ echo "Minifying ..."
 ./node_modules/.bin/uglifycss dist/index.css > dist/index.min.css
 rm -rf .gen
 echo "Deploy to web ..."
-rm -rf web/static/assets/lib/ldiconpicker/dev
-mkdir -p web/static/assets/lib/ldiconpicker/dev
-cp dist/index* web/static/assets/lib/ldiconpicker/dev/
-ln -s ../../../../../../dist/data web/static/assets/lib/ldiconpicker/dev/data
+rm -rf web/static/assets/lib/@loadingio/iconpick/dev
+mkdir -p web/static/assets/lib/@loadingio/iconpick/dev
+cp dist/index* web/static/assets/lib/@loadingio/iconpick/dev/
+ln -s ../../../../../../../dist/data web/static/assets/lib/@loadingio/iconpick/dev/data
 echo "Done."

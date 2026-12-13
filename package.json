@@ -1,6 +1,6 @@
 {
   "author": "zbryikt",
-  "name": "ldiconpicker",
+  "name": "@loadingio/iconpick",
   "license": "MIT",
   "description": "Icon Picker Widget for open source icon sets",
   "version": "0.0.1",
